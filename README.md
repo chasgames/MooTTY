@@ -11,7 +11,7 @@ One small binary for Windows, macOS and Linux. No account, no cloud, no telemetr
 
 [![Windows | macOS | Linux, 13 MB](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-13%20MB-2472c8)](https://github.com/chasgames/MooTTY/releases/latest)
 
-![Made in Jersey](https://img.shields.io/badge/Made%20in-Jersey%20%F0%9F%87%AF%F0%9F%87%AA-e8112d)
+
 ![Approved by Jersey Cows](https://img.shields.io/badge/Approved%20by-Jersey%20Cows%20%F0%9F%90%84-a1785a)
 
 </div>
