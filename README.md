@@ -10,9 +10,9 @@ One small binary for Windows, macOS and Linux. No account, no cloud, no telemetr
 ![Approved by Jersey Cows](https://img.shields.io/badge/Approved%20by-Jersey%20Cows%20%F0%9F%90%84-a1785a)
 
 [![Windows | macOS | Linux, 18 MB](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-13%20MB-2472c8)](https://github.com/chasgames/MooTTY/releases/latest)
-[![iPhone Beta](https://img.shields.io/badge/iPhone-Beta-2472c8)](https://testflight.apple.com/join/YOUR_CODE)
+[![iPhone Beta](https://img.shields.io/badge/iPhone-Beta-2472c8)](https://testflight.apple.com/join/XTM6Y2ME)
 
-<a href="https://testflight.apple.com/join/YOUR_CODE">
+<a href="https://testflight.apple.com/join/XTM6Y2ME">
   <img src="https://github.com/user-attachments/assets/854f1599-23f2-4376-82d8-5c71040b9b89" width="220" alt="Join the Beta on TestFlight">
 </a>
 
