@@ -1,5 +1,3 @@
-<img width="220" height="62" alt="testflight-duo-regular-bold(1)" src="https://github.com/user-attachments/assets/b3e91309-e524-40b1-b059-7efe3bd3a3c5" /><div align="center">
-
 <h1><img src="https://github.com/user-attachments/assets/53a351f9-bb27-4aa9-8dc3-8d4a4858cb43" width="56" align="middle" alt="">&nbsp;MooTTY</h1>
 
 **A portable, offline, hardware-key-first SSH + SFTP client.**
@@ -8,14 +6,16 @@ One small binary for Windows, macOS and Linux. No account, no cloud, no telemetr
 [![Latest release](https://img.shields.io/github/v/release/chasgames/MooTTY?label=release&color=7ee0a3)](https://github.com/chasgames/MooTTY/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/chasgames/MooTTY/total?label=downloads&color=7ee0a3)](https://github.com/chasgames/MooTTY/releases)
 [![Stars](https://img.shields.io/github/stars/chasgames/MooTTY?label=stars&color=e3c56b)](https://github.com/chasgames/MooTTY/stargazers)
+![Approved by Jersey Cows](https://img.shields.io/badge/Approved%20by-Jersey%20Cows%20%F0%9F%90%84-a1785a)
 
 [![Windows | macOS | Linux, 18 MB](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-13%20MB-2472c8)](https://github.com/chasgames/MooTTY/releases/latest)
+[![iPhone Beta](https://img.shields.io/badge/iPhone-Beta-2472c8)](https://testflight.apple.com/join/YOUR_CODE)
 
 <a href="https://testflight.apple.com/join/YOUR_CODE">
   <img src="https://github.com/user-attachments/assets/854f1599-23f2-4376-82d8-5c71040b9b89" width="220" alt="Join the Beta on TestFlight">
 </a>
 
-![Approved by Jersey Cows](https://img.shields.io/badge/Approved%20by-Jersey%20Cows%20%F0%9F%90%84-a1785a)
+
 
 </div>
 
