@@ -9,7 +9,7 @@ One small binary for Windows, macOS and Linux. No account, no cloud, no telemetr
 [![Stars](https://img.shields.io/github/stars/chasgames/MooTTY?label=stars&color=e3c56b)](https://github.com/chasgames/MooTTY/stargazers)
 ![Approved by Jersey Cows](https://img.shields.io/badge/Approved%20by-Jersey%20Cows%20%F0%9F%90%84-a1785a)
 
-[![Windows | macOS | Linux, 18 MB](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-13%20MB-2472c8)](https://github.com/chasgames/MooTTY/releases/latest)
+[![Windows | macOS | Linux](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-Stable-2472c8)](https://github.com/chasgames/MooTTY/releases/latest)
 [![iPhone Beta](https://img.shields.io/badge/iPhone-Beta-2472c8)](https://testflight.apple.com/join/XTM6Y2ME)
 
 <a href="https://testflight.apple.com/join/XTM6Y2ME">
