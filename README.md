@@ -1,3 +1,4 @@
+<div align="center">
 <h1><img src="https://github.com/user-attachments/assets/53a351f9-bb27-4aa9-8dc3-8d4a4858cb43" width="56" align="middle" alt="">&nbsp;MooTTY</h1>
 
 **A portable, offline, hardware-key-first SSH + SFTP client.**
